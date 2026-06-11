@@ -1,0 +1,369 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap');
+
+/* --- ЗМІННІ КОЛЬОРІВ --- */
+:root {
+    --light-green: #cce0a4;
+    --dark-green: #6a8c4f;
+    --bg-beige: #e1d4c2;
+    --form-pink: #dfa8bd;
+    --text-pink: #cf6688;
+}
+
+/* --- ЗАГАЛЬНІ НАЛАШТУВАННЯ --- */
+body {
+    margin: 0;
+    font-family: 'Nunito', sans-serif;
+    background-color: var(--bg-beige);
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.page-section {
+    text-align: center;
+}
+
+/* --- ШАПКА (HEADER) ТА НАВІГАЦІЯ --- */
+header {
+    background-color: var(--light-green);
+    text-align: center;
+    padding: 20px;
+    border-bottom: 2px solid #a3b87d;
+}
+
+header h1 {
+    color: var(--text-pink);
+    font-size: 3em;
+    margin: 0;
+    font-style: italic;
+}
+
+header p {
+    color: var(--dark-green);
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+nav {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+nav a {
+    background-color: var(--form-pink);
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: var(--text-pink);
+}
+
+/* =========================================
+   ГОЛОВНА СТОРІНКА (УНІКАЛЬНІ СТИЛІ)
+   ========================================= */
+
+.main-home {
+    /* Встановлюємо фонове зображення тільки для головної */
+    background-image: url('Gemini_Generated_Image_y6m6coy6m6coy6m6.png'); 
+    background-size: cover;    
+    background-repeat: no-repeat; 
+    background-position: center;  
+    
+    min-height: 80vh; 
+    padding: 0;
+    max-width: 100%;
+    margin: 0;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-home .hero-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-home .hero-box {
+    background-color: transparent; 
+    box-shadow: none;
+    padding: 20px;
+    text-align: center;
+    max-width: 800px; 
+}
+
+.main-home h2 {
+    color: var(--dark-green);
+    font-size: 3.5em; 
+    font-weight: 900; 
+    margin-bottom: 15px;
+    /* Біле обведення тексту */
+    text-shadow: 
+        3px 3px 0px #fff, 
+        -3px -3px 0px #fff, 
+        3px -3px 0px #fff, 
+        -3px 3px 0px #fff, 
+        0px 5px 15px rgba(0,0,0,0.3);
+}
+
+.main-home .hero-box p {
+    color: var(--dark-green);
+    font-size: 1.5em; 
+    font-weight: bold; 
+    margin-bottom: 30px;
+    /* Біле обведення тексту */
+    text-shadow: 
+        2px 2px 0px #fff, 
+        -2px -2px 0px #fff, 
+        2px -2px 0px #fff, 
+        -2px 2px 0px #fff;
+}
+
+/* --- ІГРОВЕ МЕНЮ (НА ГОЛОВНІЙ) --- */
+.game-menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-top: 40px;
+}
+
+.game-menu a {
+    color: #5c4d3c;
+    text-decoration: none;
+    font-size: 28px; 
+    font-weight: bold;
+    font-family: 'Comic Sans MS', 'Nunito', cursive, sans-serif;
+    letter-spacing: 1px;
+    transition: transform 0.2s, color 0.2s;
+    /* Обведення для пунктів меню */
+    text-shadow: 
+        2px 2px 0px #fff, 
+        -2px -2px 0px #fff, 
+        2px -2px 0px #fff, 
+        -2px 2px 0px #fff;
+}
+
+.game-menu a:hover {
+    color: var(--dark-green);
+    transform: scale(1.15); 
+}
+
+
+/* =========================================
+   СТОРІНКА: МАГАЗИН КВІТІВ
+   ========================================= */
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    width: 200px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+.card-img-placeholder {
+    font-size: 4em;
+    background: #f0f0f0;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.buy-btn {
+    background-color: var(--light-green);
+    color: var(--dark-green);
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 10px;
+    font-weight: bold;
+    margin-top: auto; 
+    display: inline-block;
+}
+
+.buy-btn:hover {
+    background-color: #b5c98d;
+}
+
+.restock-text {
+    margin-top: 50px;
+    color: var(--dark-green);
+    font-style: italic;
+}
+
+
+/* =========================================
+   СТОРІНКА: ДЕТАЛІ ОДНІЄЇ КВІТКИ
+   ========================================= */
+
+.details-layout {
+    display: flex;
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    gap: 30px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.flower-big-img {
+    font-size: 8em;
+    background: #f9f9f9;
+    padding: 40px;
+    border-radius: 20px;
+}
+
+.flower-info {
+    text-align: left;
+    max-width: 400px;
+}
+
+.flower-info h2 {
+    color: var(--text-pink);
+    font-size: 2em;
+    margin-top: 0;
+}
+
+.flower-info .price {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: var(--dark-green);
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: var(--text-pink);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* =========================================
+   СТОРІНКА: ФОРМА РЕЄСТРАЦІЇ
+   ========================================= */
+
+.registration-layout {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.registration-form {
+    background-color: var(--form-pink);
+    padding: 30px;
+    border-radius: 20px;
+    width: 350px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: left;
+    box-sizing: border-box;
+}
+
+.registration-form h2 {
+    color: var(--text-pink);
+    margin-top: 0;
+    text-align: center;
+    font-style: italic;
+}
+
+.registration-form label {
+    color: var(--dark-green);
+    font-weight: bold;
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    background-color: #f5f5f5;
+    border-radius: 10px;
+    padding: 0 10px;
+}
+
+.input-group i {
+    color: var(--dark-green);
+    margin-right: 10px;
+}
+
+.input-group input {
+    flex: 1;
+    padding: 12px 0;
+    border: none;
+    background: transparent;
+    outline: none;
+}
+
+.register-btn {
+    background-color: var(--light-green);
+    color: var(--dark-green);
+    border: none;
+    padding: 12px;
+    border-radius: 20px;
+    width: 100%;
+    margin-top: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+/* =========================================
+   ПІДВАЛ (FOOTER)
+   ========================================= */
+
+footer {
+    background-color: var(--light-green);
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    border-top: 2px solid #a3b87d;
+    align-items: center;
+    text-align: center;
+    color: var(--text-pink);
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.footer-item i {
+    font-size: 2em;
+    color: var(--text-pink);
+}
+
+.footer-item p {
+    margin: 5px 0 0 0;
+    font-size: 14px;
+}
